@@ -1,0 +1,9 @@
+# Meson options for TECkit Windows build
+# This file defines build options that can be customized
+
+# Note: For Windows builds with Meson, zlib and expat are always
+# statically compiled as part of the TECkit build. No external options
+# are needed for these libraries.
+#
+# Built-in options (libdir, bindir, includedir) can be customized via
+# command line: meson setup build -Dlibdir=lib64 -Dbindir=bin64 etc.
